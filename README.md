@@ -42,27 +42,27 @@ Ingénieur logiciel **Full-Stack Web & Mobile** indépendant basé à Cotonou (`
 <p align="center">
   <strong>Frontend & Mobile</strong><br/><br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,flutter,dart,figma&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,flutter,dart,figma&theme=light" />
-    <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,flutter,dart,figma&theme=dark" alt="Frontend & Mobile" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs%2Creact%2Cts%2Cjs%2Ctailwind%2Cflutter%2Cdart%2Cfigma&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs%2Creact%2Cts%2Cjs%2Ctailwind%2Cflutter%2Cdart%2Cfigma&theme=light" />
+    <img src="https://skillicons.dev/icons?i=nextjs%2Creact%2Cts%2Cjs%2Ctailwind%2Cflutter%2Cdart%2Cfigma&theme=dark" alt="Frontend & Mobile" />
   </picture>
 </p>
 
 <p align="center">
   <strong>Backend & Bases de données</strong><br/><br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,postgres,firebase,supabase,mongodb,redis&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,postgres,firebase,supabase,mongodb,redis&theme=light" />
-    <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,firebase,supabase,mongodb,redis&theme=dark" alt="Backend & Bases de données" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cpostgres%2Cfirebase%2Csupabase%2Cmongodb%2Credis&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cpostgres%2Cfirebase%2Csupabase%2Cmongodb%2Credis&theme=light" />
+    <img src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cpostgres%2Cfirebase%2Csupabase%2Cmongodb%2Credis&theme=dark" alt="Backend & Bases de données" />
   </picture>
 </p>
 
 <p align="center">
   <strong>Cloud, DevOps & Outils</strong><br/><br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,cloudflare,git,githubactions,vercel,vscode&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,cloudflare,git,githubactions,vercel,vscode&theme=light" />
-    <img src="https://skillicons.dev/icons?i=docker,cloudflare,git,githubactions,vercel,vscode&theme=dark" alt="Cloud, DevOps & Outils" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Ccloudflare%2Cgit%2Cgithubactions%2Cvercel%2Cvscode&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Ccloudflare%2Cgit%2Cgithubactions%2Cvercel%2Cvscode&theme=light" />
+    <img src="https://skillicons.dev/icons?i=docker%2Ccloudflare%2Cgit%2Cgithubactions%2Cvercel%2Cvscode&theme=dark" alt="Cloud, DevOps & Outils" />
   </picture>
 </p>
 
